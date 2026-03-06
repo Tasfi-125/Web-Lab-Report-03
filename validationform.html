@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Matrimonial Biodata Form</title>
+    <link rel="stylesheet" href="stylingform.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Matrimonial Biodata Form</h1>
+
+    <form id="biodataForm">
+
+        <h2>Personal Information</h2>
+
+        <div class="form-group">
+            <label>Full Name:</label>
+            <input type="text" id="name" required>
+
+           <label for="age">Preferred Age Range:</label>
+           <input type="number" id="age" name="age" min="18" max="60" step="1" value="25" required><br><br>
+
+            <label>Gender:</label>
+            <select id="gender" required>
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+        
+            <label>Religion:</label>
+            <input type="text" id="religion" required>
+       
+            <label>Height (cm):</label>
+            <input type="text" id="height" required>
+        
+             <label>Marital Status:</label>
+             <select id="marital_status" required>
+                <option value="">Never Married</option>
+                <option>Divorced</option>
+                <option>Widow/Widower</option>
+            </select>
+
+        <h2>Education & Profession</h2>
+        <label>Highest Educational Qualification:</label>
+        <select id="education" required>
+        <option>MSC/MA/MBA</option>
+        <option>BSC/BA/BBA</option>
+        <option>Higher Secondary Certificate (HSC)</option>
+        <option>Secondary School Certificate (SSC)</option>
+     </select><br><br>
+
+            <label>Profession:</label>
+            <input type="text" id="profession" required>
+
+            <label>Monthly Income:</label>
+            <input type="number" id="income" required>
+
+        <h2>Contact Information</h2>
+
+            <label>Email:</label>
+            <input type="email" id="email" required>
+       
+            <label>Phone Number:</label>
+            <input type="text" id="phone" required>
+       
+            <label>Address:</label>
+            <textarea id="address" required></textarea>
+            
+        <button type="submit">Submit Biodata</button>
+
+        <p id="message"></p>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
